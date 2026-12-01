@@ -4,6 +4,7 @@ window.RECIPES = [
   "Salsa-Big-Mac-Mayden.html",
   "Salsa-Big-Mac-casera-(versión-ligera).html",
   "Salsa-Big-Mac-queso-fresco-batido-0.html",
+  "Tarta-de-manzana-hiperproteica.html",
   "Tarta-queso-y-cebolla-proteico.html",
   "Ternera guisada infantil en airfryer + olla rápida.html",
   "base-pizza-proteica-cottage-y-huevo.html",
