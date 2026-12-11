@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🍚 Arroz para sushi perfecto</title>
+<style>
+  :root {
+    --bg: #f7f4ef;
+    --card: #ffffff;
+    --text: #2b2b2b;
+    --muted: #6b6b6b;
+    --accent: #4a6741;
+    --accent-light: #e3ecdf;
+    --protein: #2e7d32;
+    --warn: #fff8e1;
+    --warn-border: #f0c36d;
+    --tip: #e8f4fd;
+    --tip-border: #64b5f6;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    padding: 24px 16px;
+  }
+  .container { max-width: 760px; margin: 0 auto; }
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  }
+  h1 { font-size: 1.7rem; margin-bottom: 8px; }
+  h2 { font-size: 1.25rem; margin-bottom: 14px; color: var(--accent); }
+  h3 { color: var(--accent); margin-bottom: 6px; }
+  .badge {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 4px 6px 4px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+  th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid #eee5da; }
+  th { background: var(--accent-light); color: var(--accent); }
+  tr:last-child td { border-bottom: none; }
+  tr.total td { font-weight: 700; background: #edf3ea; }
+  ol.steps { counter-reset: step; list-style: none; }
+  ol.steps li {
+    counter-increment: step;
+    position: relative;
+    padding: 10px 0 10px 52px;
+  }
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0; top: 10px;
+    width: 34px; height: 34px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+  }
+  ol.steps li strong { color: var(--accent); }
+  .macro-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .macro-box {
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+    color: #fff;
+  }
+  .macro-box .num { font-size: 1.3rem; font-weight: 800; display: block; }
+  .macro-box .lbl { font-size: 0.78rem; opacity: 0.92; }
+  .kcal { background: #e8590c; }
+  .prot { background: var(--protein); }
+  .carb { background: #1971c2; }
+  .fat  { background: #f08c00; }
+  .note {
+    background: var(--warn);
+    border-left: 4px solid var(--warn-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.95rem;
+  }
+  .tip {
+    background: var(--tip);
+    border-left: 4px solid var(--tip-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.95rem;
+  }
+  .check-list { list-style: none; }
+  .check-list li {
+    padding: 6px 0;
+    border-bottom: 1px dashed #e3ddd4;
+  }
+  .check-list li:last-child { border-bottom: none; }
+  .small { font-size: 0.85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- CABECERA -->
+  <div class="card">
+    <h1>🍚 Arroz para sushi perfecto</h1>
+    <span class="badge">🍣 Para 2-3 personas</span>
+    <span class="badge">⏱️ ~1 h con reposos</span>
+    <span class="badge">🌾 Base del sushi</span>
+    <p style="margin-top:12px; color:var(--muted);">
+      El arroz es la base de un buen sushi: brillante, ligeramente pegajoso, con granos enteros y el equilibrio perfecto entre dulce, ácido y salado.
+    </p>
+  </div>
+
+  <!-- INGREDIENTES -->
+  <div class="card">
+    <h2>🧾 1. Ingredientes <span class="small">(para 2-3 personas)</span></h2>
+    <table>
+      <tr><th>Ingrediente</th><th>Cantidad</th></tr>
+      <tr><td>🌾 Arroz japonés de grano corto</td><td>300 g</td></tr>
+      <tr><td>💧 Agua para cocción</td><td>330 ml aprox.</td></tr>
+      <tr><td>🍶 Vinagre de arroz</td><td>45 ml</td></tr>
+      <tr><td>🍬 Azúcar</td><td>25 g</td></tr>
+      <tr><td>🧂 Sal</td><td>6 g</td></tr>
+    </table>
+    <div class="note">
+      ⚠️ <strong>Importante:</strong> compra arroz japonés de grano corto (tipo japonica). No utilices arroz largo, basmati o vaporizado.
+    </div>
+  </div>
+
+  <!-- LAVAR -->
+  <div class="card">
+    <h2>🫧 2. Lavar el arroz <span class="small">(fundamental)</span></h2>
+    <ol class="steps">
+      <li>Pon los 300 g de arroz en un recipiente.</li>
+      <li>Añade agua fría y remueve suavemente con la mano.</li>
+      <li>Escurre el agua, que saldrá blanquecina.</li>
+      <li>Repite el proceso unas <strong>4-6 veces</strong>, hasta que el agua salga bastante menos turbia.</li>
+      <li>Deja escurrir unos 10 minutos.</li>
+    </ol>
+    <div class="tip">
+      💡 No frotes los granos con fuerza porque puedes romperlos.
+    </div>
+  </div>
+
+  <!-- COCCIÓN -->
+  <div class="card">
+    <h2>🔥 3. Cocción del arroz</h2>
+    <ol class="steps">
+      <li>Pon el arroz escurrido en una cazuela.</li>
+      <li>Añade 330 ml de agua.</li>
+      <li>Tapa y deja reposar <strong>20-30 minutos</strong> antes de encender el fuego.</li>
+      <li>Calienta a fuego medio hasta que comience a hervir.</li>
+      <li>Cuando hierva, baja al mínimo y cocina durante <strong>12 minutos</strong>.</li>
+      <li>Apaga el fuego y deja reposar otros <strong>10-15 minutos sin levantar la tapa</strong>.</li>
+    </ol>
+    <div class="note">
+      ⚠️ <strong>No levantes la tapa</strong> durante la cocción. El vapor es fundamental.
+    </div>
+  </div>
+
+  <!-- ALIÑO -->
+  <div class="card">
+    <h2>🍶 4. Preparar el aliño (sushi-zu)</h2>
+    <p>Mezcla:</p>
+    <ul style="margin:8px 0 12px 20px;">
+      <li>45 ml de vinagre de arroz.</li>
+      <li>25 g de azúcar.</li>
+      <li>6 g de sal.</li>
+    </ul>
+    <p>Calienta ligeramente en un cazo o microondas, removiendo hasta disolver completamente el azúcar y la sal. <strong>No hace falta que hierva.</strong></p>
+    <div class="tip">
+      🏆 Este es uno de los secretos del buen sushi. El equilibrio entre dulce, ácido y salado marca una enorme diferencia.
+    </div>
+  </div>
+
+  <!-- MEZCLAR -->
+  <div class="card">
+    <h2>🌀 5. Mezclar el arroz con el aliño</h2>
+    <ol class="steps">
+      <li>Pasa el arroz caliente a una fuente amplia (idealmente de madera).</li>
+      <li>Reparte el aliño por toda la superficie.</li>
+      <li>Con una espátula, realiza <strong>movimientos de corte</strong>, como si estuvieras dibujando líneas, sin aplastar los granos.</li>
+      <li>Al mismo tiempo, <strong>abanica el arroz</strong> para enfriarlo.</li>
+      <li>Ve volteándolo suavemente hasta que quede brillante.</li>
+    </ol>
+    <p style="margin-top:8px;">El objetivo es enfriarlo aproximamente hasta <strong>temperatura corporal</strong>.</p>
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="card">
+    <h2>✨ 6. El resultado que buscamos</h2>
+    <p style="margin-bottom:10px;">El arroz debe quedar:</p>
+    <ul class="check-list">
+      <li>✨ Brillante.</li>
+      <li>🍚 Ligeramente pegajoso, pero sin convertirse en una pasta.</li>
+      <li>🔍 Con los granos enteros y reconocibles.</li>
+      <li>🍣 Con sabor suave a vinagre, un toque dulce y un punto salado.</li>
+    </ul>
+  </div>
+
+  <!-- TRUCOS -->
+  <div class="card">
+    <h2>🎯 Mis cinco trucos para que quede espectacular</h2>
+    <ol class="steps">
+      <li>Compra buen arroz: busca arroz japonés tipo <strong>Koshihikari</strong> si lo encuentras.</li>
+      <li>No escatimes en el lavado: elimina el exceso de almidón superficial.</li>
+      <li>Respeta el reposo: tanto antes como después de la cocción.</li>
+      <li>No aplastes el arroz: mezcla cortando, nunca removiendo como si fuera una sopa.</li>
+      <li><strong>No lo metas en la nevera:</strong> el frío endurece el almidón y estropea la textura. Consúmelo preferentemente el mismo día.</li>
+    </ol>
+  </div>
+
+  <!-- INFO NUTRICIONAL -->
+  <div class="card">
+    <h2>📊 Información nutricional</h2>
+    <p class="small" style="margin-bottom:12px;">Cálculo con valores medios: arroz japonés seco (350 kcal/100 g), azúcar (394 kcal/100 g) y vinagre de arroz (~20 kcal/100 ml). El peso final se estima en ~700 g tras la cocción (300 g de arroz seco + agua absorbida + aliño), pudiendo variar según la evaporación.</p>
+    <table>
+      <tr><th>Ingrediente</th><th>Cantidad</th><th>kcal</th><th>Proteínas</th><th>Hidratos</th><th>Grasas</th></tr>
+      <tr><td>Arroz japonés</td><td>300 g</td><td>≈1.050</td><td>19,5 g</td><td>231 g</td><td>3,0 g</td></tr>
+      <tr><td>Azúcar</td><td>25 g</td><td>≈98</td><td>0 g</td><td>25 g</td><td>0 g</td></tr>
+      <tr><td>Vinagre de arroz</td><td>45 ml</td><td>≈9</td><td>0 g</td><td>0,2 g</td><td>0 g</td></tr>
+      <tr><td>Sal</td><td>6 g</td><td>0</td><td>0 g</td><td>0 g</td><td>0 g</td></tr>
+      <tr class="total"><td>TOTAL (~700 g)</td><td>—</td><td>≈1.158</td><td>≈19,5 g</td><td>≈256 g</td><td>≈3,0 g</td></tr>
+    </table>
+
+    <h3 style="margin-top:22px;">🍽️ Totales de la receta</h3>
+    <div class="macro-grid">
+      <div class="macro-box kcal"><span class="num">≈1.158</span><span class="lbl">🔥 kcal</span></div>
+      <div class="macro-box prot"><span class="num">≈19,5 g</span><span class="lbl">💪 proteínas</span></div>
+      <div class="macro-box carb"><span class="num">≈256 g</span><span class="lbl">🍞 hidratos</span></div>
+      <div class="macro-box fat"><span class="num">≈3,0 g</span><span class="lbl">🥑 grasas</span></div>
+    </div>
+
+    <h3 style="margin-top:24px;">📊 Por 100 g</h3>
+    <table>
+      <tr><th>Nutriente</th><th>Por 100 g</th></tr>
+      <tr><td>🔥 Calorías</td><td>≈165 kcal</td></tr>
+      <tr><td>💪 Proteínas</td><td>≈2,8 g</td></tr>
+      <tr><td>🍞 Hidratos de carbono</td><td>≈36,6 g</td></tr>
+      <tr><td>🥑 Grasas</td><td>≈0,4 g</td></tr>
+    </table>
+    <div class="note">
+      ⚖️ Los valores por 100 g son aproximados porque el peso final depende de cuánta agua absorba el arroz y de la evaporación durante la cocción. Para cifras exactas, pesa el arroz terminado antes de añadir el aliño o el total ya mezclado.
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
