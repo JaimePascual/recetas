@@ -7,6 +7,7 @@ window.RECIPES = [
   "Tarta-de-manzana-hiperproteica.html",
   "Tarta-queso-y-cebolla-proteico.html",
   "Ternera guisada infantil en airfryer + olla rápida.html",
+  "arroz-sushi-perfecto.html",
   "base-pizza-proteica-cottage-y-huevo.html",
   "bizcocho-limon-Ana.html",
   "bolitas-calabacin-menosproteicas-caloricas.html",
