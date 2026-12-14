@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🍜 Caldo de ramen (sin gluten)</title>
+<style>
+  :root {
+    --bg: #f7f4ef;
+    --card: #ffffff;
+    --text: #2b2b2b;
+    --muted: #6b6b6b;
+    --accent: #b0452e;
+    --accent-light: #f8e3dd;
+    --warn: #fff8e1;
+    --warn-border: #f0c36d;
+    --tip: #e8f4fd;
+    --tip-border: #64b5f6;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    padding: 24px 16px;
+  }
+  .container { max-width: 760px; margin: 0 auto; }
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  }
+  h1 { font-size: 1.7rem; margin-bottom: 8px; }
+  h2 { font-size: 1.25rem; margin-bottom: 14px; color: var(--accent); }
+  h3 { color: var(--accent); margin-bottom: 6px; }
+  .badge {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 4px 6px 4px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+  th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid #eee5da; vertical-align: top; }
+  th { background: var(--accent-light); color: var(--accent); }
+  tr:last-child td { border-bottom: none; }
+  ol.steps { counter-reset: step; list-style: none; }
+  ol.steps li {
+    counter-increment: step;
+    position: relative;
+    padding: 10px 0 10px 52px;
+  }
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0; top: 10px;
+    width: 34px; height: 34px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+  }
+  ol.steps li strong { color: var(--accent); }
+  .note {
+    background: var(--warn);
+    border-left: 4px solid var(--warn-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.95rem;
+  }
+  .tip {
+    background: var(--tip);
+    border-left: 4px solid var(--tip-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.95rem;
+  }
+  .small { font-size: 0.85rem; color: var(--muted); }
+  @media (max-width: 560px) { .card { padding: 20px; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- CABECERA -->
+  <div class="card">
+    <h1>🍜 Caldo de ramen (sin gluten)</h1>
+    <span class="badge">🌾 Sin gluten</span>
+    <span class="badge">🍲 2 litros</span>
+    <span class="badge">⏱️ ~30 min</span>
+    <p style="margin-top:12px; color:var(--muted);">
+      Una sopa asiática muy sabrosa sin necesidad de utilizar ningún ingrediente con gluten. El secreto está en el sofrito de ajo y jengibre y en los ingredientes de umami.
+    </p>
+  </div>
+
+  <!-- INGREDIENTES -->
+  <div class="card">
+    <h2>🧾 Ingredientes</h2>
+    <table>
+      <tr><th>Ingrediente</th><th>Cantidad</th></tr>
+      <tr><td>🍗 Caldo de pollo sin gluten <span class="small">(brick Lidl, está buenísimo)</span></td><td>2 litros</td></tr>
+      <tr><td>🍶 Tamari (salsa de soja) sin gluten <span class="small">(Mercadona, ajustar al gusto)</span></td><td>60 ml</td></tr>
+      <tr><td>🫚 Jengibre fresco <span class="small">(o en polvo, queda bien)</span></td><td>20 g</td></tr>
+      <tr><td>🧄 Ajo <span class="small">(o el congelado en cuadradillos)</span></td><td>3 dientes</td></tr>
+      <tr><td>🥢 Aceite de sésamo</td><td>10 ml</td></tr>
+      <tr><td>🍄 Setas shiitake <span class="small">(o un bote de champiñones, queda bueno)</span></td><td>200 g</td></tr>
+      <tr><td>🍜 Fideos de arroz</td><td>200-240 g</td></tr>
+      <tr><td>🥚 Huevos</td><td>4 uds</td></tr>
+      <tr><td>🌿 Cebolleta <span class="small">(o puerro si no hay)</span></td><td>al gusto</td></tr>
+      <tr><td>🌶️ Guindilla <span class="small">(si te gusta el picante)</span></td><td>un poco</td></tr>
+    </table>
+    <div class="note">
+      🏆 <strong>Un ingrediente que acerca mucho al ramen auténtico:</strong> <strong>miso blanco (shiro miso)</strong> certificado sin gluten. Una o dos cucharadas disueltas en el caldo aportan muchísimo umami.
+    </div>
+  </div>
+
+  <!-- PREPARACIÓN -->
+  <div class="card">
+    <h2>👨‍🍳 Preparación</h2>
+    <ol class="steps">
+      <li><strong>Prepara el aromático.</strong> Corta el ajo y el jengibre en láminas. <span class="small">(Yo uso el ajo congelado y el jengibre en polvo. Un poco de jengibre da mucho sabor, no te pases.)</span></li>
+      <li><strong>Sofríe.</strong> En una cazuela añade el aceite de sésamo, el ajo y el jengibre. Cocina un minuto sin quemarlos.</li>
+      <li><strong>Añade el caldo.</strong> Incorpora los 2 litros de caldo.</li>
+      <li><strong>Dale personalidad asiática.</strong> Añade inicialmente 50 ml de soja. Cocina a fuego suave unos 15-20 minutos.</li>
+      <li><strong>Añade las setas.</strong> Laminadas, durante los últimos 5 minutos.</li>
+      <li><strong>Prueba.</strong> Rectifica con más soja si necesita intensidad.</li>
+      <li><strong>Cuece los fideos de arroz aparte</strong>, siguiendo las instrucciones del fabricante.</li>
+      <li><strong>Sirve.</strong> Coloca los fideos en los cuencos, añade el caldo y termina con huevo cocido y cebolleta. También puedes añadir trozos de carne.</li>
+    </ol>
+    <div class="tip">
+      💡 <strong>Mi consejo:</strong> utiliza caldo de pollo, tamari, jengibre, ajo, shiitake y miso. Conseguirás una sopa asiática muy sabrosa sin necesidad de utilizar ningún ingrediente con gluten.
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
