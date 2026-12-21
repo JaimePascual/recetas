@@ -36,6 +36,7 @@ window.RECIPES = [
   "mayonesa-alta-proteina.html",
   "membrillo-sin-azucar-con-limón.html",
   "mermelada-manzana-proteica.html",
+  "metodo-rapido-remojo-legumbres.html",
   "mousse-tiramisu-hiperproteica-sin-whey.html",
   "mousse-tiramisu-hiperproteica-whey.html",
   "natillas-proteicas-con-bebida-almendra.html",
