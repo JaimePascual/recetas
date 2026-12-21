@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🫘 Método rápido de remojo de legumbres</title>
+<style>
+  :root {
+    --bg: #f7f4ef;
+    --card: #ffffff;
+    --text: #2b2b2b;
+    --muted: #6b6b6b;
+    --accent: #a3642c;
+    --accent-light: #f4e6d4;
+    --warn: #fff8e1;
+    --warn-border: #f0c36d;
+    --tip: #e8f4fd;
+    --tip-border: #64b5f6;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    padding: 24px 16px;
+  }
+  .container { max-width: 760px; margin: 0 auto; }
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  }
+  h1 { font-size: 1.7rem; margin-bottom: 8px; }
+  h2 { font-size: 1.25rem; margin-bottom: 14px; color: var(--accent); }
+  .badge {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 4px 6px 4px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+  th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid #eee5da; }
+  th { background: var(--accent-light); color: var(--accent); }
+  ol.steps { counter-reset: step; list-style: none; }
+  ol.steps li {
+    counter-increment: step;
+    position: relative;
+    padding: 10px 0 10px 52px;
+  }
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0; top: 10px;
+    width: 34px; height: 34px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+  }
+  ol.steps li strong { color: var(--accent); }
+  .note {
+    background: var(--warn);
+    border-left: 4px solid var(--warn-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.95rem;
+  }
+  .tip {
+    background: var(--tip);
+    border-left: 4px solid var(--tip-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.95rem;
+  }
+  .gm-box {
+    background: var(--accent-light);
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    margin-top: 14px;
+  }
+  .gm-box .num { font-size: 1.6rem; font-weight: 800; color: var(--accent); }
+  .small { font-size: 0.85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- CABECERA -->
+  <div class="card">
+    <h1>🫘 Método rápido de remojo</h1>
+    <span class="badge">Alubias · Garbanzos · Lentejas</span>
+    <span class="badge">⏱️ Solo 1 hora de remojo</span>
+    <span class="badge">⚡ Olla GM 20 min</span>
+    <p style="margin-top:12px; color:var(--muted);">
+      Para cuando te has olvidado de poner las legumbres a remojar la noche anterior: en una hora están listas para cocinar.
+    </p>
+  </div>
+
+  <!-- PASO A PASO -->
+  <div class="card">
+    <h2>🫘 El remojo rápido paso a paso</h2>
+    <ol class="steps">
+      <li><strong>Cubre con agua.</strong> Pon las alubias (o garbanzos/lentejas) en una olla y cúbrelas con abundante agua fría, unos <strong>3-4 dedos por encima</strong>.</li>
+      <li><strong>Lleva a ebullición.</strong> Pon la olla al fuego hasta que el agua hierva.</li>
+      <li><strong>Hierve 2-3 minutos.</strong> Déjalas hervir durante <strong>2-3 minutos</strong>.</li>
+      <li><strong>Apaga y reposa.</strong> Apaga el fuego, <strong>tapa la olla</strong> y déjalas reposar <strong>1 hora</strong>.</li>
+      <li><strong>Escurre y enjuaga.</strong> Escurre el agua del remojo y enjuaga bien las legumbres.</li>
+      <li><strong>Listas para cocinar.</strong> Ya puedes cocinarlas normalmente.</li>
+    </ol>
+  </div>
+
+  <!-- OLLA GM -->
+  <div class="card">
+    <h2>⚡ Después: olla GM</h2>
+    <p>Una vez hecho el remojo rápido y escurridas las legumbres, pásalas a la olla programable (tipo GM):</p>
+    <div class="gm-box">
+      <p><strong>Olla GM · menú Legumbres · Alta presión</strong></p>
+      <p class="num">20 minutos</p>
+    </div>
+    <div class="tip">
+      💡 <strong>Consejo:</strong> cambiar el agua del remojo (escurrir y enjuagar) ayuda a eliminar parte de los azúcares responsables de los gases.
+    </div>
+    <div class="note">
+      ⚖️ <strong>Nota:</strong> los 20 minutos en alta presión son una referencia general; el punto exacto puede variar según el tamaño y la variedad de la legumbre. Si quedan algo firmes, alarga unos minutos más.
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
