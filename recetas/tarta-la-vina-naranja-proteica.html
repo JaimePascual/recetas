@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🍊 Tarta de queso batido 0% y naranja estilo La Viña (proteica)</title>
+<style>
+  :root {
+    --bg: #f7f4ef;
+    --card: #ffffff;
+    --text: #2b2b2b;
+    --muted: #6b6b6b;
+    --accent: #d26a14;
+    --accent-light: #fbe8d5;
+    --protein: #2e7d32;
+    --warn: #fff8e1;
+    --warn-border: #f0c36d;
+    --tip: #e8f4fd;
+    --tip-border: #64b5f6;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    padding: 24px 16px;
+  }
+  .container { max-width: 760px; margin: 0 auto; }
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  }
+  h1 { font-size: 1.7rem; margin-bottom: 8px; }
+  h2 { font-size: 1.25rem; margin-bottom: 14px; color: var(--accent); }
+  h3 { color: var(--accent); margin-bottom: 6px; }
+  .badge {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 4px 6px 4px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+  th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid #eee5da; }
+  th { background: var(--accent-light); color: var(--accent); }
+  tr:last-child td { border-bottom: none; }
+  ol.steps { counter-reset: step; list-style: none; }
+  ol.steps li {
+    counter-increment: step;
+    position: relative;
+    padding: 10px 0 10px 52px;
+  }
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0; top: 10px;
+    width: 34px; height: 34px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+  }
+  ol.steps li strong { color: var(--accent); }
+  .macro-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .macro-box {
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+    color: #fff;
+  }
+  .macro-box .num { font-size: 1.3rem; font-weight: 800; display: block; }
+  .macro-box .lbl { font-size: 0.78rem; opacity: 0.92; }
+  .kcal { background: #e8590c; }
+  .prot { background: var(--protein); }
+  .carb { background: #1971c2; }
+  .fat  { background: #f08c00; }
+  .note {
+    background: var(--warn);
+    border-left: 4px solid var(--warn-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.95rem;
+  }
+  .tip {
+    background: var(--tip);
+    border-left: 4px solid var(--tip-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 0.95rem;
+  }
+  .small { font-size: 0.85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- CABECERA -->
+  <div class="card">
+    <h1>🍊 Tarta La Viña de naranja (proteica)</h1>
+    <span class="badge">🌬️ Freidora de aire</span>
+    <span class="badge">⏱️ 35 min a 160 °C</span>
+    <span class="badge">❄️ 6 h de nevera</span>
+    <span class="badge">💪 ~105 g proteína</span>
+    <p style="margin-top:12px; color:var(--muted);">
+      Cremosa por dentro, superficie tostada y ligeramente temblorosa en el centro, pero adaptada a una receta alta en proteínas, <strong>sin harina</strong> y con pocas calorías.
+    </p>
+  </div>
+
+  <!-- INGREDIENTES -->
+  <div class="card">
+    <h2>🧾 Ingredientes <span class="small">(molde de 16-18 cm de silicona)</span></h2>
+    <table>
+      <tr><th>Ingrediente</th><th>Cantidad</th></tr>
+      <tr><td>🧀 Queso fresco batido 0%</td><td>500 g</td></tr>
+      <tr><td>🍊 Naranja pelada</td><td>200 g</td></tr>
+      <tr><td>🥚 Huevos enteros</td><td>3 uds (aprox. 150 g)</td></tr>
+      <tr><td>💪 Proteína whey vainilla</td><td>30 g</td></tr>
+      <tr><td>🍬 Eritritol</td><td>40 g</td></tr>
+      <tr><td>🍊 Ralladura de naranja</td><td>al gusto <span class="small">(muy poca)</span></td></tr>
+    </table>
+    <div class="tip">
+      ⚠️ <strong>Ralladura con cuidado:</strong> no te pases, porque si no amarga. Muy poca.
+    </div>
+    <div class="note">
+      🚫 <strong>No añadiría claras adicionales ni gelatina.</strong> Queremos evitar que quede una textura demasiado firme o gomosa.
+    </div>
+  </div>
+
+  <!-- PREPARACIÓN -->
+  <div class="card">
+    <h2>👨‍🍳 Preparación</h2>
+    <ol class="steps">
+      <li><strong>Precalienta la freidora de aire</strong> 3 minutos a 160 °C.</li>
+      <li><strong>Tritura la naranja</strong> hasta obtener un puré fino.</li>
+      <li><strong>Añade los ingredientes:</strong> el queso batido, los huevos, el eritritol y la whey.</li>
+      <li><strong>Mezcla con batidora a velocidad baja,</strong> evitando incorporar demasiado aire.</li>
+      <li><strong>Forra el molde</strong> con papel de horno humedecido.</li>
+      <li><strong>Vierte la mezcla</strong> y hornea 35 minutos a 160 °C.</li>
+      <li><strong>Comprueba el punto:</strong> la superficie debe quedar bastante tostada y el centro debe temblar al mover ligeramente el molde.</li>
+      <li><strong>Enfría y refrigera:</strong> deja enfriar a temperatura ambiente y después refrigera al menos 6 horas.</li>
+    </ol>
+  </div>
+
+  <!-- INFO NUTRICIONAL -->
+  <div class="card">
+    <h2>📊 Valores nutricionales estimados</h2>
+    <h3>🍰 Tarta completa</h3>
+    <div class="macro-grid">
+      <div class="macro-box kcal"><span class="num">~850</span><span class="lbl">🔥 kcal</span></div>
+      <div class="macro-box prot"><span class="num">~105 g</span><span class="lbl">💪 proteínas</span></div>
+      <div class="macro-box carb"><span class="num">~95 g</span><span class="lbl">🍞 carbohidratos</span></div>
+      <div class="macro-box fat"><span class="num">~23 g</span><span class="lbl">🥑 grasas</span></div>
+    </div>
+
+    <h3 style="margin-top:24px;">📊 Por cada 100 g <span class="small">(aproximadamente, más o menos como unas natillas high protein)</span></h3>
+    <table>
+      <tr><th>Nutriente</th><th>Por 100 g</th></tr>
+      <tr><td>🔥 Calorías</td><td>105 kcal</td></tr>
+      <tr><td>💪 Proteínas</td><td>13 g</td></tr>
+      <tr><td>🍞 Carbohidratos</td><td>12 g</td></tr>
+      <tr><td>🥑 Grasas</td><td>3 g</td></tr>
+    </table>
+    <div class="note">
+      📌 Estimaciones orientativas, suponiendo <strong>200 g de naranja aprovechable</strong> y unos <strong>800-820 g de tarta terminada</strong>.
+    </div>
+  </div>
+
+  <!-- CONSEJO -->
+  <div class="card">
+    <h2>💡 Mi consejo</h2>
+    <div class="tip">
+      <p>⏱️ <strong>No te pases de cocción.</strong> Es preferible sacarla cuando el centro todavía se mueve claramente. Al enfriarse, la whey y la proteína del huevo terminarán de darle consistencia. Así evitamos que se convierta en un bizcocho de queso.</p>
+      <p style="margin-top:10px;">✨ Además, la combinación de <strong>vainilla y naranja</strong> debería quedar especialmente bien.</p>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
